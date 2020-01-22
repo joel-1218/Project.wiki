@@ -1,11 +1,6 @@
 # Problem Definition
 ### Need statement
 ## Question and Answer
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 | Sr no|Question|Answer|Objective,Constraint,Function|
 | -----|--------|------|-----------------------------|
 | 1.| Which Shape and Size of robot do you want the machine in? | Square and 1*1 feet | Objective |

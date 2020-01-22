@@ -2,7 +2,7 @@
 ### Need statement
 ## Question and Answer
 | Sr no|Question|Answer|Objective,Constraint,Function|
-| -----|--------|------|-----------------------------|
+|:----:|:------:|:----:|:---------------------------:|
 | 1.| Which Shape and Size of robot do you want the machine in? | Square and 1*1 feet | Objective |
 | 2.| What Type of cleaning method the machine should use? | It should mop | Objective |
 | 3.| The source of current it should run on? | It should work on battery | Objective |

@@ -3,25 +3,22 @@
 ## Question and Answer
 
 |sr no|Question|Answer|Objective,Constraint,Function|
-|-------|------------|----------|-------------|
-|Which Shape and Size of robot do you want the machine in?| Square and 1*1 feet|Objective|
-|What Type of cleaning method the machine should use?|It should mop|Objective|
-|The source of current it should run on?|It should work on battery|Objective|
-|Machine should be fixed or portable?|The machine should be portable |Objective|
-|How portable do you want it to be?|the machine should be Lightweight|Objective|
-|On what dimension of the floor will it work?|it should at least work on a 5*5 feet floor|Objective|
-|Do you want it to use any other products excluding water?|Yes, items like antiseptic and detergents etc|Objective|
-
-|The Minimum Time the machine should work?|at least for3 hours|Constraint|
-|Type of floor where it will work?|it will work on Tiles and smooth surface|Constraint|
-|What do you think is the total budget?|Less than 2500rs|Constraint|
-|The capacity of water storage?|at least have 200ml containner|Constraint|
-|What must be the ideal weight of this device?|weigh less than 2 kgs|Constraint|
-
-
-|At which Method of automation, the machine should work?|it should be semiautomatic|Function|
-|Should it detect an obstacle?|Yes|Function|
-|What do you want to do when it detects an obstacle?|It should alert the user|Function|
-|What mode of communication do you want to have with the device?|app or  Bluetooth|Function|
-|should the machine be user-friendly?|Yes|
+|1.|-------|------------|----------|-------------|
+|2.|Which Shape and Size of robot do you want the machine in?| Square and 1*1 feet|Objective|
+|3.|What Type of cleaning method the machine should use?|It should mop|Objective|
+|4.|The source of current it should run on?|It should work on battery|Objective|
+|5.|Machine should be fixed or portable?|The machine should be portable |Objective|
+|6.|How portable do you want it to be?|the machine should be Lightweight|Objective|
+|8.|On what dimension of the floor will it work?|it should at least work on a 5*5 feet floor|Objective|
+|7.|Do you want it to use any other products excluding water?|Yes, items like antiseptic and detergents etc|Objective|
+|8.|The Minimum Time the machine should work?|at least for3 hours|Constraint|
+|9.|Type of floor where it will work?|it will work on Tiles and smooth surface|Constraint|
+|10.|What do you think is the total budget?|Less than 2500rs|Constraint|
+|11.|The capacity of water storage?|at least have 200ml containner|Constraint|
+|12.|What must be the ideal weight of this device?|weigh less than 2 kgs|Constraint|
+|13.|At which Method of automation, the machine should work?|it should be semiautomatic|Function|
+|14.|Should it detect an obstacle?|Yes|Function|
+|15.|What do you want to do when it detects an obstacle?|It should alert the user|Function|
+|16.|What mode of communication do you want to have with the device?|app or  Bluetooth|Function|
+|17.|should the machine be user-friendly?|Yes|
 

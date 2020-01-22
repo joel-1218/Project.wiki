@@ -43,4 +43,28 @@
 | 6. | Machine should be lightweight|
 
 ###  Problem definition version 1.1:-
-Design a semi-automatic floor cleaning robot that runs on a battery and which can mop any flat and smooth surface and it should be portable, where we can mop not only with water but other cleaning agents too. 
+Design a semi-automatic floor cleaning robot that runs on a battery and which can mop any flat and smooth surface and it should be portable.
+
+##  1.4 Identify Constraints
+| Sl.No | Constrains |
+| :--: | :--: |
+| 1. | Machine should at least work for 3 hours |
+| 2. | Machine will work on Tiles and smooth surface |
+| 3. | Machine should cost less than 2500rs |
+| 4. |machine should store at least 200ml |
+| 5. |Machine should weigh less than 2 kgs|
+
+###  Problem definition version 1.2:- 
+Design a semi-automatic floor cleaning robot that runs on a battery and which can mop any flat and smooth surface and it should be portable. The machine should have a dimension of one feet by one feet and should run for at least 3 hours and have a water storage capacity of 200ml. the cost of the whole system will not exceed 2,500 ₹ and does not weigh more than 2 kgs. 
+
+##  1.5 Establish Functions
+| Sl.No | Functions |
+| :--: | :--: |
+| 1. | Machine should be semiautomatic |
+| 2. | Machine should detect an obstacle |
+| 3. | Machine could alert the user |
+| 4. | Machine could sprinkle cleaning agents |
+| 5. | Machine should communicate through app |
+
+###  Problem definition version 1.2:- 
+Design a semi-automatic floor cleaning robot that runs on a battery and which can mop any flat and smooth surface and it should be portable. The machine should have a dimension of one feet by one feet and should run for at least 3 hours and have a water storage capacity of 200ml. the cost of the whole system will not exceed 2,500 ₹ and does not weigh more than 2 kgs. The machine should detect an obstacle and alert the user about it and control it by Bluetooth. we can mop not only with water but other cleaning agents too

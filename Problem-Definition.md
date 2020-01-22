@@ -3,13 +3,13 @@
 ## Question and Answer
 
 |sr no|Question|Answer|Objective,Constraint,Function|
-|1.|-------|------------|----------|-------------|
-|2.|Which Shape and Size of robot do you want the machine in?| Square and 1*1 feet|Objective|
-|3.|What Type of cleaning method the machine should use?|It should mop|Objective|
-|4.|The source of current it should run on?|It should work on battery|Objective|
-|5.|Machine should be fixed or portable?|The machine should be portable |Objective|
-|6.|How portable do you want it to be?|the machine should be Lightweight|Objective|
-|8.|On what dimension of the floor will it work?|it should at least work on a 5*5 feet floor|Objective|
+|-----|-------|------------|----------|-------------|
+|1.|Which Shape and Size of robot do you want the machine in?| Square and 1*1 feet|Objective|
+|2.|What Type of cleaning method the machine should use?|It should mop|Objective|
+|3.|The source of current it should run on?|It should work on battery|Objective|
+|4.|Machine should be fixed or portable?|The machine should be portable |Objective|
+|5.|How portable do you want it to be?|the machine should be Lightweight|Objective|
+|6.|On what dimension of the floor will it work?|it should at least work on a 5*5 feet floor|Objective|
 |7.|Do you want it to use any other products excluding water?|Yes, items like antiseptic and detergents etc|Objective|
 |8.|The Minimum Time the machine should work?|at least for3 hours|Constraint|
 |9.|Type of floor where it will work?|it will work on Tiles and smooth surface|Constraint|
@@ -20,5 +20,5 @@
 |14.|Should it detect an obstacle?|Yes|Function|
 |15.|What do you want to do when it detects an obstacle?|It should alert the user|Function|
 |16.|What mode of communication do you want to have with the device?|app or  Bluetooth|Function|
-|17.|should the machine be user-friendly?|Yes|
+|17.|should the machine be user-friendly?|Yes|Function|
 
